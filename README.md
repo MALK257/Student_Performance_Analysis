@@ -7,8 +7,10 @@ Built using **Power BI**.
 
 ---
 
-## Dashboard Preview
+## Dashboard Preview & Walkthrough
 ![Student Performance Dashboard](image/dashboard.png)
+
+* **Interactive Dashboard Walkthrough (Video):** [Watch Student performance Analysis.mp4](https://github.com/MALK257/Student_Performance_Analysis/blob/main/Student%20performance%20Analysis.mp4)
 
 ---
 
