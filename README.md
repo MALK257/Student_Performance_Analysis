@@ -10,7 +10,6 @@ Built using **Power BI**.
 ## Dashboard Preview & Walkthrough
 ![Student Performance Dashboard](image/dashboard.png)
 
-* **Interactive Dashboard Walkthrough (Video):** [Watch Demo on Google Drive](https://drive.google.com/drive/folders/1dEQjRxU4QVEpboh1GZm9F0373xX4Zqdj?usp=sharing)
 
 ---
 
@@ -67,3 +66,9 @@ The overall pass rate is only **57.11%**, meaning **1,372 students (42.89%)** di
 5. Compare teaching and assessment practices in **Grades D and E** (pass rates above **61%**) with other groups.
 6. Do not rely on parents' education alone when planning support.
 7. Repeat the analysis per department, as overall averages can hide differences between departments.
+
+
+
+
+https://github.com/user-attachments/assets/40c527c2-2365-4bd9-93bc-cd362b5465dc
+
